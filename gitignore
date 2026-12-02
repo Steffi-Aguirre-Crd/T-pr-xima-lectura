@@ -1,0 +1,12 @@
+# Datos personales que genera la app al usarla (tu lista de libros y tu tema)
+tbr_lecturas.json
+tbr_ajustes.json
+
+# Caches y editor
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.vscode/
+Thumbs.db
+.DS_Store
